@@ -1,0 +1,5 @@
+body { font-family: Arial; }
+header { background: #333; color: white; padding: 10px; }
+nav a { color: white; margin: 10px; }
+.hero { text-align: center; padding: 50px; }
+.dark { background: black; color: white; }
